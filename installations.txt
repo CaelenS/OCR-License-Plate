@@ -2,3 +2,7 @@ OpenCV version==5.0.0
 pytesseract version==5.5.3.20260724
 matplotlib version==3.11.2
 numpy version==2.5.3
+pandas version==3.0.5
+scikit-learn version==1.9.1
+PyYAML version==6.0.3
+Ultralytics version==8.4.222
